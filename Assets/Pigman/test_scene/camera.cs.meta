@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: c637ca95c54fadf40b2276a905b385e8
+timeCreated: 1477511535
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75509
+  packageName: Lowpoly Pigman
+  packageVersion: 1.0
+  assetPath: Assets/Pigman/test_scene/camera.cs
+  uploadId: 149247

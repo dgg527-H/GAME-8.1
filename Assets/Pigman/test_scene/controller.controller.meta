@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c11c8b1b3f008b040a9b8df15f8818d8
+timeCreated: 1477510623
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75509
+  packageName: Lowpoly Pigman
+  packageVersion: 1.0
+  assetPath: Assets/Pigman/test_scene/controller.controller
+  uploadId: 149247
